@@ -1,0 +1,16 @@
+# SignalLedger
+
+> SignalLedger is an independent student marketing project by team Sharekhan_SignalNotNoise and is not the official Mirae Asset Sharekhan website. All factual references to Mirae Asset Sharekhan's full-service brokerage offerings and SEBI risk disclosures are sourced strictly from sharekhan.com, and all site forms are non-storing demonstrations.
+
+## Core Pages
+
+- [Full Service Broker in India](https://signalledger.netlify.app/): Overview of full-service brokerage pillars, 2-in-1 trading and demat accounts, research, and platforms.
+- [Open Demat Account Online](https://signalledger.netlify.app/open-demat-account/): Dedicated conversion landing page with a non-storing three-field demo form (name, mobile, city).
+- [Equity Research Reports](https://signalledger.netlify.app/equity-research-reports/): Explanation of fundamental and technical equity research reports plus the January 2023 SEBI derivatives study disclosure.
+- [Discount Broker vs Full Service Broker](https://signalledger.netlify.app/discount-broker-vs-full-service-broker/): Structural comparison between execution-only discount brokers and full-service brokerage models.
+- [Demat Account Charges](https://signalledger.netlify.app/demat-account-charges/): Breakdown of standard demat and trading cost components without invented fee numbers.
+- [About and Contact Us](https://signalledger.netlify.app/about/): Student project disclosures, source policy, verification links, and a non-collecting contact section.
+
+## Extended Context
+
+- [Full Site Context](https://signalledger.netlify.app/llms-full.txt): Detailed page-by-page summary of SignalLedger content, SEBI disclosures, and official verification links.

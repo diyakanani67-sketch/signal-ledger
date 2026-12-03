@@ -1,0 +1,8 @@
+{
+  "name": "SignalLedger — Sharekhan_SignalNotNoise",
+  "description": "Student marketing project exploring Mirae Asset Sharekhan's full-service brokerage, equity research reports, and online demat account onboarding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

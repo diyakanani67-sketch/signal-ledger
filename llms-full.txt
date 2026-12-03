@@ -1,0 +1,46 @@
+# SignalLedger — Extended Site Summary
+
+> SignalLedger is an educational student marketing project created by Team Sharekhan_SignalNotNoise. SignalLedger is not the official Mirae Asset Sharekhan website. Factual descriptions are sourced exclusively from https://www.sharekhan.com/ and https://research.sharekhan.com/. Forms across the site are demonstration-only and store or transmit zero personal data.
+
+## Regulatory and Project Disclosures
+
+- Student project notice: Student project. Not the official Mirae Asset Sharekhan website.
+- Market risk disclaimer: Investments in securities market are subject to market risks. Read all the related documents carefully before investing.
+- SEBI Registration No. (as listed on sharekhan.com): INZ000171337
+- Authored by: Team Sharekhan_SignalNotNoise (student project)
+- Published and last updated: 2026-12-03
+
+## Page Summaries
+
+### 1. [Full Service Broker in India](https://signalledger.netlify.app/)
+- Explains what a full service broker in India provides beyond order execution, referencing Mirae Asset Sharekhan's ecosystem.
+- Structured equity research reports: Mirae Asset Sharekhan publishes fundamental research covering company financials and Sharekhan's 3R Matrix framework, alongside technical reports covering chart patterns, index levels, momentum indicators, and curated stock baskets such as InvesTiger.
+- 2-in-1 Trading and Demat Account: Pairs exchange order execution with NSDL and CDSL depository custody for equities, mutual funds, bonds, and ETFs across equity, derivatives, currency, and commodity segments.
+- Trading Platforms: Covers TradeTiger (desktop trading terminal for active traders with charting tools and multiple watchlists), the Mirae Asset Sharekhan mobile app, and the web portal.
+- Relationship Support, Branches, and Investor Education: Covers physical branches across India, relationship manager guidance, call-and-trade desks, and investor learning resources.
+- Includes 4 FAQs matching the page's FAQPage JSON-LD schema.
+
+### 2. [Open Demat Account Online](https://signalledger.netlify.app/open-demat-account/)
+- Focused landing page with no top navigation menu and no navigation links.
+- Outlines paperless digital onboarding concepts (PAN verification, Aadhaar OTP verification, bank account details) and 2-in-1 account capabilities.
+- Features a non-storing demo form with three fields (name, mobile, city) and the visible notice "Demo only, nothing stored".
+- Includes 3 FAQs matching the page's FAQPage JSON-LD schema.
+
+### 3. [Equity Research Reports](https://signalledger.netlify.app/equity-research-reports/)
+- Explains fundamental company analysis (balance sheets, business models, earnings updates, Sharekhan's 3R Matrix), technical chart analysis (support, resistance, momentum), and thematic stock baskets (InvesTiger).
+- Derivatives risk context: According to the January 2023 SEBI study as cited in Sharekhan's derivatives risk disclosure, about 9 in 10 individual traders in the equity Futures and Options segment incurred net losses.
+- Includes 3 FAQs matching the page's FAQPage JSON-LD schema.
+
+### 4. [Discount Broker vs Full Service Broker](https://signalledger.netlify.app/discount-broker-vs-full-service-broker/)
+- Provides a qualitative comparison table evaluating core focus, research and market calls, human and branch support, trading platforms, and pricing approach without invented fee figures.
+- Directs readers to sharekhan.com for current official brokerage schedules.
+- Includes 3 FAQs matching the page's FAQPage JSON-LD schema.
+
+### 5. [Demat Account Charges](https://signalledger.netlify.app/demat-account-charges/)
+- Explains five standard cost categories: Account Opening, Annual Maintenance Charges (AMC), Brokerage, Depository Transaction Fees (NSDL/CDSL), and Statutory & Regulatory Levies (STT, GST, stamp duty, exchange fees).
+- Intentionally omits invented rupee amounts or percentages and directs users to official tariff sheets on sharekhan.com.
+- Includes 3 FAQs matching the page's FAQPage JSON-LD schema.
+
+### 6. [About and Contact Us](https://signalledger.netlify.app/about/)
+- Documents the scope of Team Sharekhan_SignalNotNoise's student project, fact verification policy, and non-collecting demo contact form.
+- Lists official Mirae Asset Sharekhan verification links (https://www.sharekhan.com/, https://research.sharekhan.com/, YouTube, LinkedIn, X/Twitter, Facebook, Instagram) with rel="noopener nofollow".
